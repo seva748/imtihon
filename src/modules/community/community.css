@@ -1,0 +1,44 @@
+.line{
+  background: radial-gradient(230.93% 230.93% at 102.01% 2.03%, #F9ED32 0%, #EE2A7B 36%, #D22A8A 44%, #8B2AB2 60%, #1B2AF0 83%, #002AFF 88%);
+}
+
+
+
+
+
+.CommunitySwiper {
+  width: 800px !important;
+  height: 479px !important;
+  background: #299764;
+}
+
+.CommunitySwiper > .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: white !important;
+  width: 650px!important;
+  height: 333px !important;
+
+
+  /* Center slide text vertically */
+ 
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper-slide {
+  width: 50%;
+}
+
+.swiper-slide:nth-child(2n) {
+  width: 50%;
+}
+
+.swiper-slide:nth-child(3n) {
+  width: 50%;
+}
